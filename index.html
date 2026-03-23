@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio - Jaqueline</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <h2>Jaqueline</h2>
+
+    <ul>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#formacao">Formação</a></li>
+      <li><a href="#portfolio">Portfólio</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+
+    <button id="toggle-theme">🌙</button>
+  </nav>
+</header>
+
+<section id="hero">
+  <div class="hero-container">
+
+    <div class="hero-text">
+      <h1>Olá, eu sou <span id="typing"></span></h1>
+
+      <p>
+        Desenvolvedora focada em criar soluções modernas,
+        com experiência em dados, APIs e desenvolvimento web.
+      </p>
+
+      <a href="#portfolio" class="btn">Ver Projetos</a>
+
+      <div class="social-links">
+        <a href="https://github.com/Jaquelinesf2" target="_blank">GitHub</a>
+        <a href="https://linkedin.com/in/seu-linkedin" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+
+    <div class="hero-img">
+      <img src="assets/foto.jpg" alt="Foto de Jaqueline">
+    </div>
+
+  </div>
+</section>
+
+<section id="sobre">
+  <h2>Sobre Mim</h2>
+  <p>
+    Sou estudante de Engenharia de Software com formação em Análise e Desenvolvimento de Sistemas,
+    atuando com análise de dados e desenvolvimento de software.
+
+    Tenho experiência com Python, SQL, Power BI e desenvolvimento web,
+    além de interesse em criar soluções que resolvam problemas reais de forma eficiente e escalável.
+
+    Atualmente estou focada em evoluir como desenvolvedora full stack.
+  </p>
+</section>
+
+<section id="formacao">
+  <h2>Formação</h2>
+  <ul>
+    <li><strong>Engenharia de Software</strong> (cursando)</li>
+    <li><strong>Análise e Desenvolvimento de Sistemas</strong></li>
+    <li>Inglês intermediário</li>
+  </ul>
+</section>
+
+<section id="portfolio">
+  <h2>Portfólio</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>
+        <a href="https://github.com/Jaquelinesf2" target="_blank">
+          Portfólio
+        </a>
+      </h3>
+      <p>
+        Site responsivo desenvolvido com HTML, CSS e JavaScript.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>
+        <a href="https://github.com/Jaquelinesf2/furia-chatbot" target="_blank">
+          Chatbot
+        </a>
+      </h3>
+      <p>
+        Projeto de chatbot com integração de APIs.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>
+        <a href="https://github.com/Jaquelinesf2/borali" target="_blank">
+          Borali
+        </a>
+      </h3>
+      <p>
+        Aplicação web em desenvolvimento.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contato">
+  <h2>Contato</h2>
+
+  <form id="formContato">
+    <input type="text" id="nome" placeholder="Nome">
+    <input type="email" id="email" placeholder="E-mail">
+    <textarea id="mensagem" placeholder="Mensagem"></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+
+  <p id="msg"></p>
+</section>
+
+<footer>
+  <p>© 2026 Jaqueline</p>
+
+  <div class="footer-social">
+    <a href="https://github.com/Jaquelinesf2" target="_blank">GitHub</a>
+    <a href="https://linkedin.com/in/seu-linkedin" target="_blank">LinkedIn</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
